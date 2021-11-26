@@ -12,7 +12,7 @@ _nver=495
 # edit here for new version
 _sver=44
 # edit here for new build
-pkgrel=1
+pkgrel=3
 pkgname=$_linuxprefix-nvidia
 _pkgname=nvidia
 _pkgver="${_nver}.${_sver}"

@@ -6,13 +6,13 @@
 _linuxprefix=linux515-rt
 _extramodules=extramodules-5.15-rt-MANJARO
 # don't edit here
-pkgver=495.44
+pkgver=495.46
 
 _nver=495
 # edit here for new version
-_sver=44
+_sver=46
 # edit here for new build
-pkgrel=4
+pkgrel=1
 pkgname=$_linuxprefix-nvidia
 _pkgname=nvidia
 _pkgver="${_nver}.${_sver}"
@@ -32,7 +32,7 @@ install=nvidia.install
 options=(!strip)
 durl="https://us.download.nvidia.com/XFree86/Linux-x86"
 source=("${durl}_64/${_pkgver}/NVIDIA-Linux-x86_64-${_pkgver}-no-compat32.run")
-sha256sums=('31b9c5b03bdff6fbbe3eea8780c240abe1541ba5c5094fadeae622db2d33c6f9')
+sha256sums=('c9a5ce182c52de2a24ad0f4d66d9f64cc8b79c761e1cb47e38fad917f46e572e')
 
 _pkg="NVIDIA-Linux-x86_64-${_pkgver}-no-compat32"
 

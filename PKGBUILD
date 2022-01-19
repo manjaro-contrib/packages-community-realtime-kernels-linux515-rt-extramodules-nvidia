@@ -1,7 +1,5 @@
 # Maintainer: Bernhard Landauer <bernhard@manjaro.org>
-
-# Arch credits:
-# Maintainer : Thomas Baechler <thomas@archlinux.org>
+# Archlinux credits: Thomas Baechler <thomas@archlinux.org>
 
 _linuxprefix=linux515-rt
 _extramodules=extramodules-5.15-rt-MANJARO
@@ -12,7 +10,7 @@ _nver=495
 # edit here for new version
 _sver=46
 # edit here for new build
-pkgrel=5
+pkgrel=6
 pkgname=$_linuxprefix-nvidia
 _pkgname=nvidia
 _pkgver="${_nver}.${_sver}"
@@ -27,6 +25,7 @@ provides=("$_pkgname=$pkgver" "$_linuxprefix-nvidia-418xx" "$_linuxprefix-nvidia
 conflicts=("$_linuxprefix-nvidia-340xx" "$_linuxprefix-nvidia-390xx" "$_linuxprefix-nvidia-418xx"
            "$_linuxprefix-nvidia-430xx" "$_linuxprefix-nvidia-435xx" "$_linuxprefix-nvidia-440xx"
            "$_linuxprefix-nvidia-450xx" "$_linuxprefix-nvidia-470xx")
+replaces=('linux510-rt-nvidia')
 license=('custom')
 install=nvidia.install
 options=(!strip)

@@ -10,7 +10,7 @@ _nver=515
 # edit here for new version
 _sver=43.04
 # edit here for new build
-pkgrel=3
+pkgrel=2
 pkgname=$_linuxprefix-nvidia
 _pkgver="${_nver}.${_sver}"
 pkgdesc="NVIDIA drivers for linux."

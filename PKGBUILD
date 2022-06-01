@@ -11,7 +11,7 @@ _extramodules=extramodules-5.15-rt-MANJARO
 pkgname=$_linuxprefix-nvidia
 pkgdesc="NVIDIA drivers for linux"
 pkgver=515.48.07
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
@@ -19,6 +19,7 @@ groups=("$_linuxprefix-extramodules")
 depends=("$_linuxprefix" "nvidia-utils=$pkgver")
 makedepends=("$_linuxprefix-headers")
 provides=("nvidia=$pkgver" 'NVIDIA-MODULE')
+replaces=('linux510-rt-nvidia')
 options=(!strip)
 install=nvidia.install
 _durl="https://us.download.nvidia.com/XFree86/Linux-x86"

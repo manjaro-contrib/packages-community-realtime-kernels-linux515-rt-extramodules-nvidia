@@ -1,14 +1,13 @@
 EXTRAMODULES='extramodules-5.15-rt-MANJARO'
 
 post_install() {
-    depmod $(cat /usr/lib/modules/$EXTRAMODULES/version)
-    echo 'In order to use nvidia module, reboot the system.'
+    depmod "$(cat /usr/lib/modules/${EXTRAMODULES}/version)"
 }
 
 post_upgrade() {
-    depmod $(cat /usr/lib/modules/$EXTRAMODULES/version)
+    post_install
 }
 
 post_remove() {
-    depmod $(cat /usr/lib/modules/$EXTRAMODULES/version)
+    post_install
 }

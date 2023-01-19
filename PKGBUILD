@@ -10,8 +10,8 @@ _extramodules=extramodules-5.15-rt-MANJARO
 
 pkgname=$_linuxprefix-nvidia
 pkgdesc="NVIDIA drivers for linux"
-pkgver=525.78.01
-pkgrel=3
+pkgver=525.85.05
+pkgrel=1
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
@@ -24,7 +24,7 @@ options=(!strip)
 install=nvidia.install
 _durl="https://us.download.nvidia.com/XFree86/Linux-x86"
 source=("${_durl}_64/${pkgver}/NVIDIA-Linux-x86_64-${pkgver}-no-compat32.run")
-sha256sums=('914f705c65f0ec79b4a6d74c5faf836c542be052df336c113f23fd3780ce0a87')
+sha256sums=('a6109c2fc1d271185f5ae2b997dc68c93af43e1583143bf80e254290a9a3b039')
 
 _pkg="NVIDIA-Linux-x86_64-${pkgver}-no-compat32"
 
